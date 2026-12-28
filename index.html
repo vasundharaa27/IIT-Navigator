@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>IIT Kharagpur Campus Navigator</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><link rel="stylesheet" href="css/style.css"></head><body>
+<aside>
+ <h1>Kharagpur campus navigator</h1>
+ <div class="row"><button id="mLive" class="on">Live map</button><button id="mPlan">Blueprint</button><button id="theme">Dark mode</button></div>
+ <label>From<select id="from"></select></label>
+ <label>To<select id="to"></select></label>
+ <div class="row"><button id="go" class="primary">Start navigation</button><button id="reset">Reset</button><button id="locate">My location</button></div>
+ <p id="status" role="status">Loading campus places…</p>
+ <div id="planTools" hidden>
+  <label>Blueprint setup<select id="edit"><option value="">Off</option><option value="place">Place the destination</option><option value="path">Draw walkways</option><option value="scale">Set scale (2 clicks)</option></select></label>
+  <div class="row"><button id="newPath">New walkway</button><button id="export">Export setup</button></div>
+  <label>Load blueprint image<input type="file" id="img" accept="image/*"></label>
+ </div>
+ <input id="search" type="search" placeholder="Search places" aria-label="Search places">
+ <div id="recent"></div><div id="list"></div>
+</aside>
+<main><div id="live"></div><div id="plan" hidden></div></main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="js/locations.js"></script><script src="js/navigation.js"></script><script src="js/modern-map.js"></script><script src="js/blueprint.js"></script><script src="js/app.js"></script>
+</body></html>
